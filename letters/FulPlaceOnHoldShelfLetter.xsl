@@ -27,10 +27,8 @@
 <div class="messageBody">
   <p>@@following_item_requested_on@@ <xsl:value-of select="notification_data/request/create_date"/>, @@can_picked_at@@ <xsl:value-of select="notification_data/request/assigned_unit_name"/>.</p>
 
-		        <div style="border:1px solid black;padding:0 8px;">
-		            <p style="font-style:italic;"><span style="font-weight:bold;text-decoration:underline;">Please Note:</span> You may not be able to borrow the item if you have any active fines/fees at any UC Campus.</p>
-                    <p style="font-style:italic;">You can verify the status of your account online by logging in to your institution's library account and reviewing the Fines + Fees tab for each campus listed.</p>
-                </div>
+		            <p><span style="font-weight:bold;text-decoration:underline;">Please Note:</span> You may not be able to borrow the item if you have any active fines/fees at any UC Campus.</p>
+                    <p>You can verify the status of your account online by logging in to your institution's library account and reviewing the Fines + Fees tab for each campus listed.</p>
 
 <xsl:if test="notification_data/request/work_flow_entity/expiration_date">
 		<p>@@note_item_held_until@@ <xsl:value-of select="notification_data/request/work_flow_entity/expiration_date"/>.</p>
